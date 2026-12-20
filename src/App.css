@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.home {
+    text-align: center;
+    padding: 40px;
+}
+
+.home-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background-color: #e0f2fe;
+    padding: 30px;
+    width: 250px;
+    border-radius: 10px;
+}
